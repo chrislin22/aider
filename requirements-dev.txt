@@ -10,7 +10,7 @@ babel==2.15.0
     # via sphinx
 build==1.2.1
     # via pip-tools
-certifi==2024.7.4
+certifi==2026.10.18
     # via
     #   -c requirements.txt
     #   requests
@@ -37,7 +37,7 @@ dill==0.3.8
     #   pathos
 distlib==0.3.8
     # via virtualenv
-docutils==0.20.1
+docutils==0.23.1
     # via
     #   sphinx
     #   sphinx-rtd-theme
